@@ -7,4 +7,4 @@
 - [Excel Formulas to Summarise Monthly Data into Quarters](https://www.myonlinetraininghub.com/excel-formulas-to-summarise-monthly-data-into-quarters)
 - [Excel Dynamic Named Ranges](https://www.myonlinetraininghub.com/excel-dynamic-named-ranges)
 - [Resource Downloads](https://www.myonlinetraininghub.com/workbook-downloads)
-  
+- [Excel Tools](https://ramblings.mcpher.com/)
