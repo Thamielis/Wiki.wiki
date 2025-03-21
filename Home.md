@@ -29,3 +29,7 @@
   > :memo: PSModulesHelp hinzufügen
 
   > :memo: KnowledgeBase hinzufügen
+
+## 4. Wikies
+    - [Netlify Blog|(https://blog.in-pro.org)
+    - [Thamielis Pages](https://thamielis.github.io)
