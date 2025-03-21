@@ -1,8 +1,34 @@
 # PowerShell Links
 
+- [PowerShell Links](#powershell-links)
+  - [GitHub](#github)
+    - [Meine Scripts](#meine-scripts)
+    - [Interessante Repos](#interessante-repos)
+  - [Runspace](#runspace)
+  - [Visio](#visio)
+  - [Html, Excel Reports](#html-excel-reports)
+  - [Active Directory](#active-directory)
+  - [Klassen](#klassen)
+  - [Meraki](#meraki)
+  - [PNP](#pnp)
+  - [VSCode](#vscode)
+  - [Blogs](#blogs)
+  - [Sharepoint](#sharepoint)
+
 ## GitHub
 
+### Meine Scripts
 - [Mein Repo to Wiki Script](Scripts/GithubRepoWiki/Get-MyGithub.ps1)
+
+### Interessante Repos
+- [Evotec](https://github.com/EvotecIT)
+- [msorensDocTreeGenerator Combine the help pages of your PS cmdlets into a tree-structured HTML web site](https://github.com/msorens/DocTreeGenerator)
+- [msorensMonitorFactory PowerShell framework to generate near-real-time monitors for any data resources](https://github.com/msorens/MonitorFactory)
+- [GitHub - msorensSqlDiffFramework A Visual Differencing Engine for Dissimilar Data Sources](https://github.com/msorens/SqlDiffFramework)
+- [GitHub - msorensXmlDoc2CmdletDoc Create cmdlet XML help files from XML doc comments](https://github.com/msorens/XmlDoc2CmdletDoc)
+- [GitHub - PoshCodePowerShellPracticeAndStyle The Unofficial PowerShell Best Practices and Style Guide](https://github.com/PoshCode/PowerShellPracticeAndStyle)
+- [Klassen]
+  - [Classes](https://github.com/devops-collective-inc/PSConfBookExtras/blob/main/volume-01/murrah-classes-rest-api/classes.ps1)
 
 ## Runspace
 
@@ -23,7 +49,7 @@
 - [PSParseHTML - Parse HTML PowerShell Module - Evotec](https://evotec.xyz/powershell-modules/psparsehtml-parse-html-powershell-module/)
 - [Seamless HTML Report Creation Harness the Power of Markdown with PSWriteHTML PowerShell Module](https://evotec.xyz/unlocking-seamless-html-report-creation-harness-the-power-of-markdown-with-pswritehtml-powershell-module/)
 
-[### Evotec](EvotecIT_links.md)
+- [### Evotec](EvotecIT_links.md)
 
 ## Active Directory
 
@@ -105,19 +131,10 @@
 - [PowerShell One-Liners Variables, Parameters, Properties, and Objects - Simple Talk](https://www.red-gate.com/simple-talk/sysadmin/powershell/powershell-one-liners-variables-parameters-properties-and-objects/)
 - [PowerShell One-Liners Help, Syntax, Display and Files - Simple Talk](https://www.red-gate.com/simple-talk/sysadmin/powershell/powershell-one-liners-help-syntax-display-and-files/)
 - [PowerShell Data Basics XML - Simple Talk](https://www.red-gate.com/simple-talk/sysadmin/powershell/powershell-data-basics-xml/)
-- [PowerShell Data Basics File-Based Data - Simple Talk](https://www.red-gate.com/simple-talk/sysadmin/powershell/powershell-data-basics-file-based-data/)
+- [PowerShell Data Basics File-Based Data - Simple Talk](https://www.red-gate.com/simple-talk/sysadmin/powershell/powershell-data-basics-file-based-data/)-
 
-## Github
-
-- [Evotec](https://github.com/EvotecIT)
-- [msorensDocTreeGenerator Combine the help pages of your PS cmdlets into a tree-structured HTML web site](https://github.com/msorens/DocTreeGenerator)
-- [msorensMonitorFactory PowerShell framework to generate near-real-time monitors for any data resources](https://github.com/msorens/MonitorFactory)
-- [GitHub - msorensSqlDiffFramework A Visual Differencing Engine for Dissimilar Data Sources](https://github.com/msorens/SqlDiffFramework)
-- [GitHub - msorensXmlDoc2CmdletDoc Create cmdlet XML help files from XML doc comments](https://github.com/msorens/XmlDoc2CmdletDoc)
-- [GitHub - PoshCodePowerShellPracticeAndStyle The Unofficial PowerShell Best Practices and Style Guide](https://github.com/PoshCode/PowerShellPracticeAndStyle)
-- Klassen
-  - [Classes](https://github.com/devops-collective-inc/PSConfBookExtras/blob/main/volume-01/murrah-classes-rest-api/classes.ps1)
-
-### Sharepoint
+## Sharepoint
 
 - [pnp/script-samples: A sample gallery of scripts to manage all things Microsoft 365.](https://github.com/pnp/script-samples)
+
+

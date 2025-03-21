@@ -1,31 +1,21 @@
-# Index
 
-## Table of Content
-
-- [Index](#index)
-  - [Table of Content](#table-of-content)
-  - [ReposWiki](#reposwiki)
-  - [1. PowerShell](#1-powershell)
-    - [1.1. CIM](#11-cim)
-    - [1.2. Inventory](#12-inventory)
-    - [1.3. .NET](#13-net)
-  - [2. ConfigurationManager](#2-configurationmanager)
-    - [2.1. GitHub](#21-github)
-  - [3. Veeam](#3-veeam)
-    - [3.1. GitHub](#31-github)
-    - [3.2. PowerShell](#32-powershell)
-    - [3.3. RESTful API](#33-restful-api)
-    - [3.4. Tape](#34-tape)
-    - [3.5. How To Design and Implement a Policy Based Backup System](#35-how-to-design-and-implement-a-policy-based-backup-system)
-  - [4. NetApp](#4-netapp)
-  - [5. RemoteDesktopManager](#5-remotedesktopmanager)
-  - [6. Deep Learning](#6-deep-learning)
-  - [10. Links](#10-links)
-    - [10.1. eBooks](#101-ebooks)
-
-## ReposWiki
-
-- [ReposWiki](<ReposWiki/ReposWiki.md>)
+- [1. PowerShell](#1-powershell)
+  - [1.1. CIM](#11-cim)
+  - [1.2. Inventory](#12-inventory)
+  - [1.3. .NET](#13-net)
+- [2. ConfigurationManager](#2-configurationmanager)
+  - [2.1. GitHub](#21-github)
+- [3. Veeam](#3-veeam)
+  - [3.1. GitHub](#31-github)
+  - [3.2. PowerShell](#32-powershell)
+  - [3.3. RESTful API](#33-restful-api)
+  - [3.4. Tape](#34-tape)
+  - [3.5. How To Design and Implement a Policy Based Backup System](#35-how-to-design-and-implement-a-policy-based-backup-system)
+- [4. NetApp](#4-netapp)
+- [5. RemoteDesktopManager](#5-remotedesktopmanager)
+- [6. Deep Learning](#6-deep-learning)
+- [10. Links](#10-links)
+  - [10.1. eBooks](#101-ebooks)
 
 ## 1. PowerShell
 
@@ -37,7 +27,7 @@
 ### 1.1. CIM
 
 - [Microsoft](https://github.com/Thamielis/Microsoft)
-  - [Get Info via CIM](<https://github.com/Thamielis/Microsoft/Get info via CIM.ps1>)
+- [Get Info via CIM](<https://github.com/Thamielis/Microsoft/Get info via CIM.ps1>)
 
 ### 1.2. Inventory
 
@@ -47,13 +37,9 @@
 ### 1.3. .NET
 
 - [How To Integrate .NET Classes Into PowerShell Scripts](https://www.itprotoday.com/powershell/how-to-integrate-net-classes-into-powershell-scripts)
-
 - [How To Use .NET Properties And Methods In PowerShell](https://www.itprotoday.com/powershell/how-to-use-net-properties-and-methods-in-powershell)
-
 - [Enhancing PowerShell With .NET Classes and Methods](https://www.itprotoday.com/powershell/enhancing-powershell-with-net-classes-and-methods)
-
 - [Getting Started Using GitHub Copilot for PowerShell Scripting](https://www.itprotoday.com/powershell/getting-started-using-github-copilot-for-powershell-scripting)
-
 - [Building Graphical PowerShell Tools: A Three-Part Guide](https://www.itprotoday.com/powershell/building-graphical-powershell-tools-a-three-part-guide)
 
 ## 2. ConfigurationManager
@@ -73,9 +59,9 @@
 
 - [Veeam](<Veeam Links.md>)
   
-- [Best Practices](<Knowledge/Veeam/Best Practices/index.md>)
+- [Best Practices](<Knowledge/Veeam/Best Practices/index>)
 - [vSphere User Guide](https://helpcenter.veeam.com/docs/backup/vsphere/overview.html?ver=120)
-- [vSphere User Guide Knowledge](<Knowledge/Veeam/vSphere User Guide/index.md>)
+- [vSphere User Guide Knowledge](<Knowledge/Veeam/vSphere User Guide/index>)
   
 - [Veeam Goodies](https://rhyshammond.com/veeam-goodies/)
 
