@@ -29,7 +29,7 @@
 - [NetApp](<NetApp\NetApp>)
 - [Network](<Network\Network>)
 - [NoCategory](<NoCategory\NoCategory>)
-- [PowerShell](<PowerShell\PowerShell>)
+- [PowerShell](PowerShell\PowerShell)
 	![PowerShell.png](../images/PowerShell.png)
 - [Python](<Python\Python>)
 - [Runspaces](<Runspaces\Runspaces>)
