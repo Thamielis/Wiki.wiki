@@ -1,6 +1,6 @@
 
 > [!IMPORTANT]
-> ***PowerShell*** ![PowerShell Logo](https://upload.wikimedia.org/wikipedia/commons/2/2f/PowerShell_5.0_icon.png)
+> ***PowerShell*** <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/PowerShell_5.0_icon.png" style="width: 100px; height: auto;">
 >   **gMSA**
 >     - [:bangbang: Using gMSA for Remoting](Knowledge/PowerShell/gMSA/Using%20Group%20Managed%20Service%20Accounts%20(gMSAs)%20for%20PowerShell%20Remoting.md)
 >   ***Runspace***
