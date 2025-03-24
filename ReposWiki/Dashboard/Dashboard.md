@@ -12,7 +12,7 @@
 - [idrac_snmp-grafana](<https://github.com/Thamielis/idrac_snmp-grafana>)
 	> :memo: SNMP Based Dashboard to Monitor Dell Hosts via iDRAC 
 - [TheDashboard](<https://github.com/Thamielis/TheDashboard>)
-	> :memo: ![PowerShell.png](../images/PowerShell.png) TheDashboard is a PowerShell module that generates nice HTML dashboard that's main goal is to integrate multiple reports created by other PowerShell modules. It's main goal is to provide a single plac 
+	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/PowerShell.png" width="auto" height="25" style="vertical-align: bottom; ">  TheDashboard is a PowerShell module that generates nice HTML dashboard that's main goal is to integrate multiple reports created by other PowerShell modules. It's main goal is to provide a single plac 
 - [veeam-grafana](<https://github.com/Thamielis/veeam-grafana>)
 	> :memo: Grafana dashboard for Veeam solutions 
 

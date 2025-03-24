@@ -15,7 +15,7 @@
 - [Driver](<Driver\Driver>)
 - [eBooks](<eBooks\eBooks>)
 - [Excel](<Excel\Excel>)
-	![Microsoft_Excel.png](../images/Microsoft_Excel.png)
+	<img src="https://github.com/Thamielis/Wiki/blob/main/images/Microsoft_Excel.png" width="auto" height="25" style="vertical-align: bottom; ">
 - [Grafana](<Grafana\Grafana>)
 - [Knowledge](<Knowledge\Knowledge>)
 - [Kostwein](<Kostwein\Kostwein>)
@@ -25,12 +25,12 @@
 - [MECM](<MECM\MECM>)
 - [Mermaid](<Mermaid\Mermaid>)
 - [Microsoft](<Microsoft\Microsoft>)
-	![Microsoft.png](../images/Microsoft.png)
+	<img src="https://github.com/Thamielis/Wiki/blob/main/images/Microsoft.png" width="auto" height="25" style="vertical-align: bottom; ">
 - [NetApp](<NetApp\NetApp>)
 - [Network](<Network\Network>)
 - [NoCategory](<NoCategory\NoCategory>)
-- [PowerShell](PowerShell\PowerShell)
-	![PowerShell.png](../images/PowerShell.png)
+- [PowerShell](<PowerShell\PowerShell>)
+	<img src="https://github.com/Thamielis/Wiki/blob/main/images/PowerShell.png" width="auto" height="25" style="vertical-align: bottom; ">
 - [Python](<Python\Python>)
 - [Runspaces](<Runspaces\Runspaces>)
 - [Sophos](<Sophos\Sophos>)
@@ -40,7 +40,7 @@
 - [Veeam](<Veeam\Veeam>)
 - [Visio](<Visio\Visio>)
 - [VMware](<VMware\VMware>)
-	![VMware_ESXi.png](../images/VMware_ESXi.png)
+	<img src="https://github.com/Thamielis/Wiki/blob/main/images/VMware_ESXi.png" width="auto" height="25" style="vertical-align: bottom; ">
 - [Windows](<Windows\Windows>)
 
 [Home](../home)

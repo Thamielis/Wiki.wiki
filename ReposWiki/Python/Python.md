@@ -16,9 +16,9 @@
 - [sample-python-package](<https://github.com/Thamielis/sample-python-package>)
 	> :memo: Example python package layout with cython support, including instructions. 
 - [vCenterRest](<https://github.com/Thamielis/vCenterRest>)
-	> :memo: ![VMware-ESXi.png](../images/VMware-ESXi.png) Python REST API for managing VMWARE vCenter REST API.  Forked from PyU4V 
+	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/VMware-ESXi.png" width="auto" height="25" style="vertical-align: bottom; ">  Python REST API for managing VMWARE vCenter REST API.  Forked from PyU4V 
 - [VeeamBP](<https://github.com/Thamielis/VeeamBP>)
 	> :memo: New VeeamBP Store 
 - [vsphere-automation-sdk-python](<https://github.com/Thamielis/vsphere-automation-sdk-python>)
-	> :memo: ![VMware-ESXi.png](../images/VMware-ESXi.png) Python samples, language bindings, and API reference documentation for vSphere, VMC, and NSX-T using the VMware REST API 
+	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/VMware-ESXi.png" width="auto" height="25" style="vertical-align: bottom; ">  Python samples, language bindings, and API reference documentation for vSphere, VMC, and NSX-T using the VMware REST API 
 

@@ -10,11 +10,11 @@
 - [idrac_snmp-grafana](<https://github.com/Thamielis/idrac_snmp-grafana>)
 	> :memo: SNMP Based Dashboard to Monitor Dell Hosts via iDRAC 
 - [PowerShell.HardwareMonitor](<https://github.com/Thamielis/PowerShell.HardwareMonitor>)
-	> :memo: ![PowerShell.png](../images/PowerShell.png) Module for local and remote data acquisition temperature, load and other sensors system, for implement monitoring via InfluxDB and Grafana 
+	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/PowerShell.png" width="auto" height="25" style="vertical-align: bottom; ">  Module for local and remote data acquisition temperature, load and other sensors system, for implement monitoring via InfluxDB and Grafana 
 - [veeam_grafana](<https://github.com/Thamielis/veeam_grafana>)
 	> :memo: Scripts and other herbs for Veeam and Grafana 
 - [veeam-enterprise_manager-grafana](<https://github.com/Thamielis/veeam-enterprise_manager-grafana>)
-	> :memo: ![PowerShell.png](../images/PowerShell.png) How to monitor a Veeam Enterprise Manager Environment using Powershell, Telegraf, InfluxDB and Grafana 
+	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/PowerShell.png" width="auto" height="25" style="vertical-align: bottom; ">  How to monitor a Veeam Enterprise Manager Environment using Powershell, Telegraf, InfluxDB and Grafana 
 - [veeam-grafana](<https://github.com/Thamielis/veeam-grafana>)
 	> :memo: Grafana dashboard for Veeam solutions 
 
