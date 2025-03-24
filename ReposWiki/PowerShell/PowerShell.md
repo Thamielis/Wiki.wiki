@@ -121,8 +121,8 @@
 	> :memo: Powershell template to create your custom inventories with WMI Class 
 - [powershell-script-helpers](<https://github.com/In-Pro-Org/powershell-script-helpers>)
 	> :memo: Various helpers for PowerShell scripts I have found useful 
-- [PowerShell-Scripts](<https://github.com/In-Pro-Org/PowerShell-Scripts>)
-	> :memo: My everyday PS code as well as a collection of scripts I have downloaded for reference 
+- [PowerShell-Scripts](<https://github.com/Thamielis/PowerShell-Scripts>)
+	> :memo: Scripts from my blog 
 - [Powershell-Templates](<https://github.com/Thamielis/Powershell-Templates>)
 	> :memo: Standard Templates in powershell 
 - [PowerShell-Translation-Guide](<https://github.com/In-Pro-Org/PowerShell-Translation-Guide>)

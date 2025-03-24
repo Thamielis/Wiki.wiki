@@ -1,4 +1,10 @@
 # MECM
+- [CMBuilder](<https://github.com/Thamielis/CMBuilder>)
+	> :memo: Automatic application creation for ConfigMgr 
+- [CMHealthCheck](<https://github.com/Thamielis/CMHealthCheck>)
+	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/PowerShell.png" width="auto" height="25" style="vertical-align: bottom; ">  ConfigMgr Health Check Reporting PowerShell functions 
+- [CMToolbox](<https://github.com/Thamielis/CMToolbox>)
+	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/PowerShell.png" width="auto" height="25" style="vertical-align: bottom; ">  Misc powershell scripts 
 - [ConfigMgr](<https://github.com/Thamielis/ConfigMgr>)
 	> :memo: A repo of useful items for the everyday ConfigMgr admin. 
 - [configmgr-hub-firstparty](<https://github.com/Thamielis/configmgr-hub-firstparty>)

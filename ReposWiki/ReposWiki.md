@@ -3,6 +3,7 @@
 [Home](../home)
 
 ## Categories
+- [ActiveDirectory](<ActiveDirectory/ActiveDirectory>)
 - [AwesomeList](<AwesomeList/AwesomeList>)
 - [ChatGPT](<ChatGPT/ChatGPT>)
 - [CheatSheets](<CheatSheets/CheatSheets>)
