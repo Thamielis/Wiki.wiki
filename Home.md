@@ -1,6 +1,6 @@
 
 > [!IMPORTANT]
-><img src="https://github.com/Thamielis/Wiki/blob/main/images/PowerShell.png" width="25" height="auto" style="vertical-align: bottom;">  ***PowerShell***
+><img src="https://github.com/Thamielis/Wiki/blob/main/images/PowerShell.png" width="auto" height="25" style="vertical-align: bottom;">  ***PowerShell***
 >
 >>**gMSA**
 >>>[:bangbang: Using gMSA for Remoting](Knowledge/PowerShell/gMSA/Using%20Group%20Managed%20Service%20Accounts%20(gMSAs)%20for%20PowerShell%20Remoting.md)
@@ -8,15 +8,15 @@
 >>***Runspace***
 >>>[:exclamation: Invoke-ProducerConsumer](Scripts/Invoke-ProducerConsumer.ps1)
 >>
->***GitHub***
+><img src="https://github.com/Thamielis/Wiki/blob/main/images/GitHub.png" width="auto" height="25" style="vertical-align: middle;">  ***GitHub***
 >>[:bulb: Mein Repo to Wiki Script](Scripts/GithubRepoWiki/Get-MyGithub.ps1)
 >
-><img src="https://seeklogo.com/images/V/veeam-software-vector-logo-7F4B9D4E6C-seeklogo.com.png" alt="Veeam Logo" width="25" height="auto" style="vertical-align: bottom;"> **Veeam**
+>**Veeam**
 >>[Veeam](Links/Veeam)
 >>
 >>[:bangbang: Backup Infra erstellen](<https://jorgedelacruz.uk/2020/03/09/veeam-how-to-design-and-implement-a-backup-system-based-on-sla-policies-part-i-design-architecture-and-tagging-in-vsphere>)
 >
-><img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" alt="Wiki Logo" width="25" height="auto" style="vertical-align: bottom;"> **Wiki**
+><img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" alt="Wiki Logo" width="auto" height="25" style="vertical-align: bottom;"> **Wiki**
 >>[:information_source: Working with advanced formatting](https://docs.github.com/de/get-started/writing-on-github/working-with-advanced-formatting)
 >
 
