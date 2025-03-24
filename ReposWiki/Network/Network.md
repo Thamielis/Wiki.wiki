@@ -1,6 +1,6 @@
 # Network
 - [Downloads](<https://github.com/Thamielis/Downloads>)
-	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/PowerShell.png" width="auto" height="25" style="vertical-align: bottom; ">  <img src="https://github.com/Thamielis/Wiki/blob/main/images/Microsoft_Excel.png" width="auto" height="25" style="vertical-align: bottom; ">  <img src="https://github.com/Thamielis/Wiki/blob/main/images/Microsoft.png" width="auto" height="25" style="vertical-align: bottom; ">  AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 
+	> :memo: AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 
 - [netdevops-lab-as-code](<https://github.com/Thamielis/netdevops-lab-as-code>)
 	> :memo: Sample scripts and examples for deploying network devices and other lab elements. 
 - [netprog_basics](<https://github.com/Thamielis/netprog_basics>)
@@ -18,9 +18,37 @@
 - [rpi-networklab](<https://github.com/Thamielis/rpi-networklab>)
 	> :memo: No Description... 
 - [SDN](<https://github.com/Thamielis/SDN>)
-	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/PowerShell.png" width="auto" height="25" style="vertical-align: bottom; ">  <img src="https://github.com/Thamielis/Wiki/blob/main/images/Microsoft.png" width="auto" height="25" style="vertical-align: bottom; ">  This repo includes PowerShell scripts and VMM service templates for setting up the Microsoft Software Defined Networking (SDN) Stack using Windows Server 2016 
+	> :memo: This repo includes PowerShell scripts and VMM service templates for setting up the Microsoft Software Defined Networking (SDN) Stack using Windows Server 2016 
 - [snmlipv6utf8snmptelnetsshweb](<https://github.com/Thamielis/snmlipv6utf8snmptelnetsshweb>)
-	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/Microsoft_Excel.png" width="auto" height="25" style="vertical-align: bottom; ">  Simple Network Management Language (SNML) is a scripting language similar to natural language. It uses snmp, telnet, ping, dns, arp, ssh, tcp, udp, web and other protocols to access network devices. T 
+	> :memo: Simple Network Management Language (SNML) is a scripting language similar to natural language. It uses snmp, telnet, ping, dns, arp, ssh, tcp, udp, web and other protocols to access network devices. T 
 - [sshautomator](<https://github.com/Thamielis/sshautomator>)
 	> :memo: Automate the execution of SSH commands for network devices via spreadsheet.  Saved output to local machine. 
+
+## ActiveDirectory
+- [Downloads](<https://github.com/Thamielis/Downloads>)
+	> :memo: AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 
+
+## Excel
+- [Downloads](<https://github.com/Thamielis/Downloads>)
+	> :memo: AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 
+- [snmlipv6utf8snmptelnetsshweb](<https://github.com/Thamielis/snmlipv6utf8snmptelnetsshweb>)
+	> :memo: Simple Network Management Language (SNML) is a scripting language similar to natural language. It uses snmp, telnet, ping, dns, arp, ssh, tcp, udp, web and other protocols to access network devices. T 
+
+## Microsoft
+- [Downloads](<https://github.com/Thamielis/Downloads>)
+	> :memo: AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 
+- [SDN](<https://github.com/Thamielis/SDN>)
+	> :memo: This repo includes PowerShell scripts and VMM service templates for setting up the Microsoft Software Defined Networking (SDN) Stack using Windows Server 2016 
+
+## PowerShell
+- [Downloads](<https://github.com/Thamielis/Downloads>)
+	> :memo: AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 
+- [SDN](<https://github.com/Thamielis/SDN>)
+	> :memo: This repo includes PowerShell scripts and VMM service templates for setting up the Microsoft Software Defined Networking (SDN) Stack using Windows Server 2016 
+
+## Windows
+- [Downloads](<https://github.com/Thamielis/Downloads>)
+	> :memo: AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 
+- [SDN](<https://github.com/Thamielis/SDN>)
+	> :memo: This repo includes PowerShell scripts and VMM service templates for setting up the Microsoft Software Defined Networking (SDN) Stack using Windows Server 2016 
 

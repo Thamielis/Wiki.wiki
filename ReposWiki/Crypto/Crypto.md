@@ -10,3 +10,9 @@
 - [trading-indicator](<https://github.com/Thamielis/trading-indicator>)
 	> :memo: provide trading technical indicator values based on data of almost crypto currency exchanges 
 
+## Trading
+- [Superalgos](<https://github.com/Thamielis/Superalgos>)
+	> :memo: Free, open-source crypto trading bot, automated bitcoin / cryptocurrency trading software, algorithmic trading bots. Visually design your crypto trading bot, leveraging an integrated charting system,  
+- [trading-indicator](<https://github.com/Thamielis/trading-indicator>)
+	> :memo: provide trading technical indicator values based on data of almost crypto currency exchanges 
+

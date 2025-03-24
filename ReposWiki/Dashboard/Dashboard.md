@@ -12,7 +12,33 @@
 - [idrac_snmp-grafana](<https://github.com/Thamielis/idrac_snmp-grafana>)
 	> :memo: SNMP Based Dashboard to Monitor Dell Hosts via iDRAC 
 - [TheDashboard](<https://github.com/Thamielis/TheDashboard>)
-	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/PowerShell.png" width="auto" height="25" style="vertical-align: bottom; ">  TheDashboard is a PowerShell module that generates nice HTML dashboard that's main goal is to integrate multiple reports created by other PowerShell modules. It's main goal is to provide a single plac 
+	> :memo: TheDashboard is a PowerShell module that generates nice HTML dashboard that's main goal is to integrate multiple reports created by other PowerShell modules. It's main goal is to provide a single plac 
+- [veeam-grafana](<https://github.com/Thamielis/veeam-grafana>)
+	> :memo: Grafana dashboard for Veeam solutions 
+
+## Grafana
+- [Grafana-NetApp_ontap](<https://github.com/Thamielis/Grafana-NetApp_ontap>)
+	> :memo: Grafana Dashboard that shows NetApp ONTAP information, and metrics, from the RESTful API  
+- [Grafana-vSohere](<https://github.com/Thamielis/Grafana-vSohere>)
+	> :memo: Provides a Grafana dashboard using an InfluxDB back-end 
+- [idrac_snmp-grafana](<https://github.com/Thamielis/idrac_snmp-grafana>)
+	> :memo: SNMP Based Dashboard to Monitor Dell Hosts via iDRAC 
+- [veeam-grafana](<https://github.com/Thamielis/veeam-grafana>)
+	> :memo: Grafana dashboard for Veeam solutions 
+
+## NetApp
+- [Grafana-NetApp_ontap](<https://github.com/Thamielis/Grafana-NetApp_ontap>)
+	> :memo: Grafana Dashboard that shows NetApp ONTAP information, and metrics, from the RESTful API  
+
+## PowerShell
+- [TheDashboard](<https://github.com/Thamielis/TheDashboard>)
+	> :memo: TheDashboard is a PowerShell module that generates nice HTML dashboard that's main goal is to integrate multiple reports created by other PowerShell modules. It's main goal is to provide a single plac 
+
+## Template
+- [coreui-free-bootstrap-admin-template](<https://github.com/Thamielis/coreui-free-bootstrap-admin-template>)
+	> :memo: Free Bootstrap Admin & Dashboard Template  
+
+## Veeam
 - [veeam-grafana](<https://github.com/Thamielis/veeam-grafana>)
 	> :memo: Grafana dashboard for Veeam solutions 
 

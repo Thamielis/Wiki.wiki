@@ -16,9 +16,27 @@
 - [sample-python-package](<https://github.com/Thamielis/sample-python-package>)
 	> :memo: Example python package layout with cython support, including instructions. 
 - [vCenterRest](<https://github.com/Thamielis/vCenterRest>)
-	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/VMware-ESXi.png" width="auto" height="25" style="vertical-align: bottom; ">  Python REST API for managing VMWARE vCenter REST API.  Forked from PyU4V 
+	> :memo: Python REST API for managing VMWARE vCenter REST API.  Forked from PyU4V 
 - [VeeamBP](<https://github.com/Thamielis/VeeamBP>)
 	> :memo: New VeeamBP Store 
 - [vsphere-automation-sdk-python](<https://github.com/Thamielis/vsphere-automation-sdk-python>)
-	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/VMware-ESXi.png" width="auto" height="25" style="vertical-align: bottom; ">  Python samples, language bindings, and API reference documentation for vSphere, VMC, and NSX-T using the VMware REST API 
+	> :memo: Python samples, language bindings, and API reference documentation for vSphere, VMC, and NSX-T using the VMware REST API 
+
+## Classes
+- [python-recipes](<https://github.com/Thamielis/python-recipes>)
+	> :memo: A set of various classes, modules, templates... like a bunch of recipes or ingredients to cook bigger python apps.  
+
+## Trading
+- [Python-Algorithmic-Trading-Cookbook](<https://github.com/Thamielis/Python-Algorithmic-Trading-Cookbook>)
+	> :memo: Python Algorithmic Trading Cookbook, published by Packt 
+
+## Veeam
+- [VeeamBP](<https://github.com/Thamielis/VeeamBP>)
+	> :memo: New VeeamBP Store 
+
+## VMware
+- [vCenterRest](<https://github.com/Thamielis/vCenterRest>)
+	> :memo: Python REST API for managing VMWARE vCenter REST API.  Forked from PyU4V 
+- [vsphere-automation-sdk-python](<https://github.com/Thamielis/vsphere-automation-sdk-python>)
+	> :memo: Python samples, language bindings, and API reference documentation for vSphere, VMC, and NSX-T using the VMware REST API 
 

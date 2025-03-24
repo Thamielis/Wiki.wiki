@@ -6,9 +6,23 @@
 - [awesome-pinescript](<https://github.com/Thamielis/awesome-pinescript>)
 	> :memo: A Comprehensive Collection of Everything Related to Tradingview Pine Script.  
 - [awesome-powershell](<https://github.com/In-Pro-Org/awesome-powershell>)
-	> :memo: <img src="https://github.com/Thamielis/Wiki/blob/main/images/PowerShell.png" width="auto" height="25" style="vertical-align: bottom; ">  A curated list of delightful PowerShell modules and resources 
+	> :memo: A curated list of delightful PowerShell modules and resources 
 - [awesome-systematic-trading](<https://github.com/Thamielis/awesome-systematic-trading>)
 	> :memo: A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading. 
 - [awesome-vscode](<https://github.com/Thamielis/awesome-vscode>)
 	> :memo: 🎨 A curated list of delightful VS Code packages and resources. 
+
+## eBooks
+- [awesome-systematic-trading](<https://github.com/Thamielis/awesome-systematic-trading>)
+	> :memo: A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading. 
+
+## PowerShell
+- [awesome-powershell](<https://github.com/In-Pro-Org/awesome-powershell>)
+	> :memo: A curated list of delightful PowerShell modules and resources 
+
+## Trading
+- [awesome-pinescript](<https://github.com/Thamielis/awesome-pinescript>)
+	> :memo: A Comprehensive Collection of Everything Related to Tradingview Pine Script.  
+- [awesome-systematic-trading](<https://github.com/Thamielis/awesome-systematic-trading>)
+	> :memo: A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading. 
 
