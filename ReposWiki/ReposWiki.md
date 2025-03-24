@@ -3,12 +3,12 @@
 [Home](../home)
 
 ## Categories
-- [ActiveDirectory](<ActiveDirectory/ActiveDirectory>)
-- [AwesomeList](<AwesomeList/AwesomeList>)
-- [ChatGPT](<ChatGPT/ChatGPT>)
-- [CheatSheets](<CheatSheets/CheatSheets>)
-- [Classes](<Classes/Classes>)
-- [Crypto](<Crypto/Crypto>)
+### [ActiveDirectory](<ActiveDirectory/ActiveDirectory>)
+### [AwesomeList](<AwesomeList/AwesomeList>)
+### [ChatGPT](<ChatGPT/ChatGPT>)
+### [CheatSheets](<CheatSheets/CheatSheets>)
+### [Classes](<Classes/Classes>)
+### [Crypto](<Crypto/Crypto>)
 - [Dashboard](<Dashboard/Dashboard>)
 - [Debugging](<Debugging/Debugging>)
 - [Devolutions](<Devolutions/Devolutions>)
