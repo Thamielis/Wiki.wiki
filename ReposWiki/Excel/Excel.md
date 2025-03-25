@@ -48,10 +48,6 @@
 - [Veeam.Documentor](<https://github.com/Thamielis/Veeam.Documentor>)
 	> :memo: A powershell module to document Veeam Backup & Replication configuration and to export it to a excel workbook 
 
-## ActiveDirectory
-- [Downloads](<https://github.com/Thamielis/Downloads>)
-	> :memo: AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 
-
 ## ChatGPT
 - [Integrate-ChatGPT-in-Excel-using-VBA](<https://github.com/Thamielis/Integrate-ChatGPT-in-Excel-using-VBA>)
 	> :memo: Revolutionize your spreadsheet game with OpenAI's ChatGPT in Microsoft Excel using my custom VBA code. Automate tedious tasks and add a new level of intelligence to your data analysis. The code is ava 

@@ -10,10 +10,6 @@
 - [RDMSamples-ps](<https://github.com/Thamielis/RDMSamples-ps>)
 	> :memo: Remote Desktop Manager (RDM) samples of powershell code 
 
-## ActiveDirectory
-- [devolutions-labs](<https://github.com/Thamielis/devolutions-labs>)
-	> :memo: Self-contained Hyper-V Active Directory Lab Environment 
-
 ## PowerShell
 - [DevolutionsScriptLibrary](<https://github.com/Thamielis/DevolutionsScriptLibrary>)
 	> :memo: ScriptLibrary offers a suite of PowerShell scripts for the IT administrator seeking to automate routine tasks and optimize operational workflows. 

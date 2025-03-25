@@ -280,14 +280,6 @@
 - [winget-install](<https://github.com/Thamielis/winget-install>)
 	> :memo: Install winget tool using PowerShell! Prerequisites automatically installed. Works on Windows 10/11 and Server 2022. 
 
-## ActiveDirectory
-- [ADEssentials](<https://github.com/In-Pro-Org/ADEssentials>)
-	> :memo: PowerShell Active Directory helper functions to manage healthy Active Directory 
-- [Downloads](<https://github.com/Thamielis/Downloads>)
-	> :memo: AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 
-- [PSADSync](<https://github.com/KOWThamielis/PSADSync>)
-	> :memo: A PowerShell module to sync users from an external data source to Active Directory. 
-
 ## AwesomeList
 - [awesome-powershell](<https://github.com/In-Pro-Org/awesome-powershell>)
 	> :memo: A curated list of delightful PowerShell modules and resources 
@@ -385,10 +377,6 @@
 	> :memo: No Description... 
 
 ## MECM
-- [CMHealthCheck](<https://github.com/Thamielis/CMHealthCheck>)
-	> :memo: ConfigMgr Health Check Reporting PowerShell functions 
-- [CMToolbox](<https://github.com/Thamielis/CMToolbox>)
-	> :memo: Misc powershell scripts 
 - [ConfigMgrClientTCPPortTester](<https://github.com/Thamielis/ConfigMgrClientTCPPortTester>)
 	> :memo: WPF / PowerShell tool to test port connectivity for SCCM Clients 
 - [DriverAssist](<https://github.com/Thamielis/DriverAssist>)

@@ -48,12 +48,6 @@
 - [winutil](<https://github.com/Thamielis/winutil>)
 	> :memo: Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates 
 
-## ActiveDirectory
-- [Downloads](<https://github.com/Thamielis/Downloads>)
-	> :memo: AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 
-- [Project-Sauron](<https://github.com/Thamielis/Project-Sauron>)
-	> :memo: Tools to create a Native Windows Audit Collection Platform. Active Directory example provided 
-
 ## Excel
 - [Downloads](<https://github.com/Thamielis/Downloads>)
 	> :memo: AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 

@@ -7,6 +7,8 @@
 	> :memo: No Description... 
 - [BGProcess](<https://github.com/Thamielis/BGProcess>)
 	> :memo: Start a process and asynchronously access the STDIO streams 
+- [CMBuilder](<https://github.com/Thamielis/CMBuilder>)
+	> :memo: Automatic application creation for ConfigMgr 
 - [coding-questions](<https://github.com/Thamielis/coding-questions>)
 	> :memo: Coding interview questions with solutions (deprecated) 
 - [CompanyPortalSystemTrayTool](<https://github.com/Thamielis/CompanyPortalSystemTrayTool>)
@@ -69,6 +71,8 @@
 	> :memo: No Description... 
 - [module_utility_Dell_Command_Update](<https://github.com/Thamielis/module_utility_Dell_Command_Update>)
 	> :memo: Wrapper module for Dell Command Update. 
+- [NamingConvention](<https://github.com/Thamielis/NamingConvention>)
+	> :memo: Naming convention for Active Directory objects 
 - [occu](<https://github.com/Thamielis/occu>)
 	> :memo: No Description... 
 - [office-scripts-docs](<https://github.com/Thamielis/office-scripts-docs>)

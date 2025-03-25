@@ -24,10 +24,6 @@
 - [sshautomator](<https://github.com/Thamielis/sshautomator>)
 	> :memo: Automate the execution of SSH commands for network devices via spreadsheet.  Saved output to local machine. 
 
-## ActiveDirectory
-- [Downloads](<https://github.com/Thamielis/Downloads>)
-	> :memo: AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 
-
 ## Excel
 - [Downloads](<https://github.com/Thamielis/Downloads>)
 	> :memo: AD Health Check, Send HTML Email,  Ping machines, Encrypt Password,Bulk Password,Microsoft Teams,Monitor Certificate expiry, Monitor cert expiry, AD attributes, IP to Hostname, Export AD group, CSV to 

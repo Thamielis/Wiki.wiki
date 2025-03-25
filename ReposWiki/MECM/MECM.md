@@ -1,10 +1,4 @@
 # MECM
-- [CMBuilder](<https://github.com/Thamielis/CMBuilder>)
-	> :memo: Automatic application creation for ConfigMgr 
-- [CMHealthCheck](<https://github.com/Thamielis/CMHealthCheck>)
-	> :memo: ConfigMgr Health Check Reporting PowerShell functions 
-- [CMToolbox](<https://github.com/Thamielis/CMToolbox>)
-	> :memo: Misc powershell scripts 
 - [ConfigMgr](<https://github.com/Thamielis/ConfigMgr>)
 	> :memo: A repo of useful items for the everyday ConfigMgr admin. 
 - [configmgr-hub-firstparty](<https://github.com/Thamielis/configmgr-hub-firstparty>)
@@ -85,10 +79,6 @@
 	> :memo: Icons for use with applications deployed via Microsoft Intune / MDM / ConfigMgr etc. 
 
 ## PowerShell
-- [CMHealthCheck](<https://github.com/Thamielis/CMHealthCheck>)
-	> :memo: ConfigMgr Health Check Reporting PowerShell functions 
-- [CMToolbox](<https://github.com/Thamielis/CMToolbox>)
-	> :memo: Misc powershell scripts 
 - [ConfigMgrClientTCPPortTester](<https://github.com/Thamielis/ConfigMgrClientTCPPortTester>)
 	> :memo: WPF / PowerShell tool to test port connectivity for SCCM Clients 
 - [DriverAssist](<https://github.com/Thamielis/DriverAssist>)
