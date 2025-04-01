@@ -38,5 +38,6 @@
 
 ## 4. Wikies
   > - [PSMosulesDoku](https://thamielis.github.io/PSModulesDoku/)
+  > - [PSKnowledge](https://thamielis.github.io/PSKnowledge/ClassExplorer/gasm.html)
   > - [Mein Netlify Blog](<https://blog.in-pro.org>)
   > - [Thamielis Pages](<https://thamielis.github.io>)
