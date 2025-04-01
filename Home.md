@@ -37,5 +37,6 @@
   > :memo: KnowledgeBase hinzufügen
 
 ## 4. Wikies
+  > - [PSMosulesDoku](https://thamielis.github.io/PSModulesDoku/)
   > - [Mein Netlify Blog](<https://blog.in-pro.org>)
   > - [Thamielis Pages](<https://thamielis.github.io>)
